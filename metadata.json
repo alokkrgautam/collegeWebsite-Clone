@@ -1,0 +1,7 @@
+{
+  "name": "GEC Sheikhpura Clone",
+  "description": "A comprehensive web portal clone for Government Engineering College Sheikhpura, featuring department info, notice boards, and an AI-powered student assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
